@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architettura & Zero-Lock-in — HearthNode</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Hearth<span>Node</span></a>
+            <nav class="nav-links">
+                <a href="index.html">Panoramica</a>
+                <a href="architettura.html" class="active">Architettura & Zero-Lock-in</a>
+                <a href="studi.html">Per Studi & Creator</a>
+                <a href="demo-os.html">Prova HearthOS Beta</a>
+            </nav>
+            <a href="index.html#ordina" class="btn btn-primary">Acquista da 299 €</a>
+        </div>
+    </header>
+
+    <section class="hero" style="padding-bottom: 60px;">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">Ingegneria della Fiducia</span>
+                <h1>Costruito per funzionare anche se noi non esistessimo più.</h1>
+                <p>Il più grande difetto dei dispositivi smart moderni è la dipendenza dai server del produttore. Con HearthNode i tuoi file, la tua rete e la tua casa restano sempre tuoi.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="zero-lockin" class="features">
+        <div class="container">
+            <div class="features-grid">
+                <article class="feature-card">
+                    <h3>1. File System Standard (Btrfs / ZFS)</h3>
+                    <p>Non usiamo formati proprietari cifrati in modo chiuso. Se l'hardware dovesse danneggiarsi tra 10 anni, ti basta aprire lo sportello magnetico, estrarre gli SSD NVMe e inserirli in un adattatore USB su qualsiasi PC o Mac per ritrovare tutte le tue cartelle intatte.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>2. Connessione Diretta WireGuard P2P</h3>
+                    <p>Quando sei fuori casa, l'app HearthNode stabilisce un tunnel crittografato diretto (peer-to-peer) verso il tuo dispositivo domestico utilizzando lo standard aperto WireGuard. Nessun server centrale legge o instrada i tuoi dati.</p>
+                </article>
+
+                <article class="feature-card" id="batteria">
+                    <h3>3. Batteria Tampone LiFePO4 + eSIM 5G</h3>
+                    <p>Se va via la corrente o qualcuno manomette il cavo della fibra esterna, HearthNode non si spegne: passa istantaneamente alla batteria interna (30 minuti di autonomia) e attiva la rete cellulare di emergenza per inviarti gli allarmi delle telecamere.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>4. Separazione dal Router Operatore</h3>
+                    <p>Collegandosi via Ethernet al router già presente in casa, HearthNode evita il rischio di lasciare l'intera abitazione senza Internet in caso di manutenzione o aggiornamento del sistema.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="specs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Specifiche Hardware Complete</h2>
+                <p>Componenti selezionati per silenziosità assoluta e continuità operativa 24/7.</p>
+            </div>
+            <table class="specs-table">
+                <tbody>
+                    <tr>
+                        <th>Architettura CPU & AI</th>
+                        <td>SoC Octa-Core ARM64 a basso consumo + NPU da 6 TOPS per riconoscimento locale (persone, pacchi, targhe)</td>
+                    </tr>
+                    <tr>
+                        <th>Rete & Interfacce</th>
+                        <td>1x 10GbE RJ45 Auto-Sensing, 2x USB-C 3.2 Gen 2 (10 Gbps), Slot Nano-SIM / eSIM 5G di backup</td>
+                    </tr>
+                    <tr>
+                        <th>Protocolli Domotici</th>
+                        <td>Matter over Thread, Zigbee 3.0, Bluetooth Low Energy 5.3, supporto nativo ONVIF/RTSP per telecamere</td>
+                    </tr>
+                    <tr>
+                        <th>Archiviazione NVMe</th>
+                        <td>2x Slot M.2 2280 PCIe Gen4 accessibili da sportello magnetico inferiore (RAID 1 mirroring o RAID 0)</td>
+                    </tr>
+                    <tr>
+                        <th>Continuità Elettrica</th>
+                        <td>Batteria tampone interna LiFePO4 ad alta durata (fino a 30 minuti in caso di blackout)</td>
+                    </tr>
+                    <tr>
+                        <th>Display & Sensori</th>
+                        <td>OLED circolare capacitivo da 3.4", sensore di prossimità ToF, interruttore hardware Privacy Mode</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 HearthNode S.r.l. — Tutti i diritti riservati.</p>
+            <a href="demo-os.html" class="btn btn-secondary">Prova l'interfaccia HearthOS Beta</a>
+        </div>
+    </footer>
+
+</body>
+</html>
